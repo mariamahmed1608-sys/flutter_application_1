@@ -7,8 +7,9 @@ void main() async {
   WidgetsFlutterBinding.ensureInitialized();
 
   await Supabase.initialize(
-    url: 'https://supabase.co',
-    anonKey: 'sb_publishable_UY0EeJ6q-kkXAc6L6YQXqA_UQjyMRxY',
+    url: 'https://vymqgzotubujdclpnosu.supabase.co',
+    anonKey:
+        'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InZ5bXFnem90dWJ1amRjbHBub3N1Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTM4ODIzNTgsImV4cCI6MjEwOTQ1ODM1OH0.-2RtKVYM5XuaVYwX7jYKPL8dRwrpCAH4NFkq23gMGhg',
   );
 
   runApp(const DalilakApp());
